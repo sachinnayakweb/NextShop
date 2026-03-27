@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
+
 <body>
 
     <!-- Header Section -->
@@ -19,7 +21,7 @@
                 <a href="index.html" class="logo">
                     <i class="fas fa-shopping-bag"></i> NexShop
                 </a>
-                
+
                 <!-- Location Setting -->
                 <div class="location-dropdown" id="locationDropdown">
                     <div class="location-btn" id="locationBtn">
@@ -45,8 +47,8 @@
 
             <!-- Search Bar -->
             <div class="nav-center">
-                <form class="search-bar" onsubmit="event.preventDefault();">
-                    <input type="text" placeholder="Search for products, brands and categories...">
+                <form class="search-bar" id="searchForm">
+                    <input type="text" id="searchInput" placeholder="Search for products, brands and categories...">
                     <button type="submit" aria-label="Search"><i class="fas fa-search"></i></button>
                 </form>
             </div>
@@ -60,7 +62,7 @@
                     <i class="far fa-user"></i> Register/Login
                 </a>
                 <a href="cart.html" class="nav-link cart-link">
-                    <i class="fas fa-shopping-cart"></i> Cart 
+                    <i class="fas fa-shopping-cart"></i> Cart
                     <span class="cart-count">3</span>
                 </a>
             </div>
@@ -81,7 +83,7 @@
 
     <main class="main-wrapper">
         <div class="container">
-            
+
             <!-- Recommendations Section -->
             <section class="recommendations">
                 <h2 class="section-title">Recommended for You</h2>
@@ -89,12 +91,14 @@
                     <!-- Product 1 -->
                     <div class="product-card">
                         <div class="product-badge">Bestseller</div>
-                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Nike Air Max" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+                            alt="Nike Air Max" class="product-img">
                         <div class="product-info">
                             <div class="product-category">Sneakers</div>
                             <h3 class="product-title">Nike Air Max 270 React Premium</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
                                 <span>(428)</span>
                             </div>
                             <div class="product-price-row">
@@ -109,12 +113,14 @@
 
                     <!-- Product 2 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Wireless Headphones" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80"
+                            alt="Wireless Headphones" class="product-img">
                         <div class="product-info">
                             <div class="product-category">Audio</div>
                             <h3 class="product-title">Sony WH-1000XM4 Wireless Noise Canceling Headphones</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
                                 <span>(1.2k)</span>
                             </div>
                             <div class="product-price-row">
@@ -129,12 +135,14 @@
                     <!-- Product 3 -->
                     <div class="product-card">
                         <div class="product-badge" style="background: var(--warning)">20% OFF</div>
-                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80"
+                            alt="Smart Watch" class="product-img">
                         <div class="product-info">
                             <div class="product-category">Wearables</div>
                             <h3 class="product-title">Apple Watch Series 8 GPS, 45mm</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
                                 <span>(84)</span>
                             </div>
                             <div class="product-price-row">
@@ -146,15 +154,17 @@
                             </div>
                         </div>
                     </div>
-                    
+
                     <!-- Product 4 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=80" alt="Camera" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=80" alt="Camera"
+                            class="product-img">
                         <div class="product-info">
                             <div class="product-category">Cameras</div>
                             <h3 class="product-title">Fujifilm X-T4 Mirrorless Digital Camera</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
                                 <span>(210)</span>
                             </div>
                             <div class="product-price-row">
@@ -174,12 +184,14 @@
                 <div class="product-grid">
                     <!-- Electronics Product 1 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&q=80" alt="Gaming Console" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&q=80"
+                            alt="Gaming Console" class="product-img">
                         <div class="product-info">
                             <div class="product-category">Gaming</div>
                             <h3 class="product-title">PlayStation 5 Console - Standard Edition</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
                                 <span>(3.5k)</span>
                             </div>
                             <div class="product-price-row">
@@ -192,12 +204,14 @@
                     </div>
                     <!-- Electronics Product 2 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=400&q=80" alt="Laptop" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=400&q=80" alt="Laptop"
+                            class="product-img">
                         <div class="product-info">
                             <div class="product-category">Laptops</div>
                             <h3 class="product-title">Dell XPS 13 OLED Touchscreen Laptop</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
                                 <span>(145)</span>
                             </div>
                             <div class="product-price-row">
@@ -210,18 +224,20 @@
                     </div>
                 </div>
             </section>
-            
+
             <section class="category-section" id="fashion">
                 <h2 class="section-title">Trending in Fashion</h2>
                 <div class="product-grid">
                     <!-- Fashion Product 1 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1551028719-01c1eb562251?w=400&q=80" alt="Leather Jacket" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1551028719-01c1eb562251?w=400&q=80"
+                            alt="Leather Jacket" class="product-img">
                         <div class="product-info">
                             <div class="product-category">Men's Apparel</div>
                             <h3 class="product-title">Classic Black Leather Moto Jacket</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
                                 <span>(92)</span>
                             </div>
                             <div class="product-price-row">
@@ -234,12 +250,14 @@
                     </div>
                     <!-- Fashion Product 2 -->
                     <div class="product-card">
-                        <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=400&q=80" alt="Handbag" class="product-img">
+                        <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=400&q=80" alt="Handbag"
+                            class="product-img">
                         <div class="product-info">
                             <div class="product-category">Accessories</div>
                             <h3 class="product-title">Designer Crossbody Leather Handbag</h3>
                             <div class="product-rating">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
                                 <span>(315)</span>
                             </div>
                             <div class="product-price-row">
@@ -262,7 +280,8 @@
             <h3 style="margin-bottom: 0.5rem; color: #fff;">NexShop</h3>
             <p>Your ultimate shopping destination for premium brands and products.</p>
             <p style="margin-top: 2rem;">&copy; 2026 NexShop. All rights reserved.</p>
-            <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 1rem; color: #9ca3af; font-size: 1.2rem;">
+            <div
+                style="margin-top: 1rem; display: flex; justify-content: center; gap: 1rem; color: #9ca3af; font-size: 1.2rem;">
                 <i class="fab fa-facebook"></i>
                 <i class="fab fa-twitter"></i>
                 <i class="fab fa-instagram"></i>
@@ -272,4 +291,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

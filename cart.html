@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
+
 <body>
     <!-- Header Section (Simplified for Cart) -->
     <header class="header-container">
@@ -28,90 +30,43 @@
     <main class="main-wrapper">
         <div class="container">
             <div class="cart-header">
-                <h1>Shopping Cart <span style="font-size: 1.2rem; color: var(--gray); font-weight: 500;">(3 Items)</span></h1>
+                <h1>Shopping Cart <span style="font-size: 1.2rem; color: var(--gray); font-weight: 500;"
+                        id="summaryItemCount">(0 items)</span></h1>
             </div>
 
             <div class="cart-layout">
                 <!-- Cart Items -->
-                <div class="cart-items">
-                    <div class="cart-item">
-                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Product" class="cart-item-img">
-                        <div class="cart-item-info">
-                            <h3 class="cart-item-title">Nike Air Max 270 React Premium</h3>
-                            <div class="cart-item-category">Color: Black/White | Size: 42</div>
-                            <div class="cart-item-price">$129.99</div>
-                        </div>
-                        <div class="cart-item-actions">
-                            <div class="qty-control">
-                                <button>-</button>
-                                <span>1</span>
-                                <button>+</button>
-                            </div>
-                            <button class="remove-btn"><i class="fas fa-trash"></i> Remove</button>
-                        </div>
-                    </div>
-
-                    <div class="cart-item">
-                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Product" class="cart-item-img">
-                        <div class="cart-item-info">
-                            <h3 class="cart-item-title">Sony WH-1000XM4 Wireless Headphones</h3>
-                            <div class="cart-item-category">Color: Silver</div>
-                            <div class="cart-item-price">$348.00</div>
-                        </div>
-                        <div class="cart-item-actions">
-                            <div class="qty-control">
-                                <button>-</button>
-                                <span>1</span>
-                                <button>+</button>
-                            </div>
-                            <button class="remove-btn"><i class="fas fa-trash"></i> Remove</button>
-                        </div>
-                    </div>
-
-                    <div class="cart-item">
-                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Product" class="cart-item-img">
-                        <div class="cart-item-info">
-                            <h3 class="cart-item-title">Apple Watch Series 8 GPS</h3>
-                            <div class="cart-item-category">45mm Midnight Aluminum Case</div>
-                            <div class="cart-item-price">$399.00</div>
-                        </div>
-                        <div class="cart-item-actions">
-                            <div class="qty-control">
-                                <button>-</button>
-                                <span>1</span>
-                                <button>+</button>
-                            </div>
-                            <button class="remove-btn"><i class="fas fa-trash"></i> Remove</button>
-                        </div>
-                    </div>
+                <div class="cart-items" id="cartItemsContainer">
+                    <!-- Dynamic Cart Items injected by JS -->
                 </div>
 
                 <!-- Order Summary -->
                 <div class="order-summary">
                     <h2>Order Summary</h2>
                     <div class="summary-row">
-                        <span>Subtotal (3 items)</span>
-                        <span>$876.99</span>
+                        <span>Subtotal</span>
+                        <span id="summarySubtotal">$0.00</span>
                     </div>
                     <div class="summary-row">
                         <span>Shipping Estimate</span>
-                        <span>$12.50</span>
+                        <span id="summaryShipping">$0.00</span>
                     </div>
                     <div class="summary-row">
                         <span>Tax Estimate</span>
-                        <span>$73.50</span>
+                        <span id="summaryTax">$0.00</span>
                     </div>
-                    
+
                     <div class="summary-total">
                         <span>Total</span>
-                        <span>$962.99</span>
+                        <span id="summaryTotal">$0.00</span>
                     </div>
-                    
+
                     <button class="checkout-btn" onclick="alert('Redirecting to secure checkout payment gateway...')">
                         Proceed to Checkout <i class="fas fa-lock" style="margin-left: 0.5rem; font-size: 0.9rem;"></i>
                     </button>
-                    
-                    <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 0.5rem; color: var(--gray); font-size: 1.5rem;">
+
+                    <div
+                        style="margin-top: 1rem; display: flex; justify-content: center; gap: 0.5rem; color: var(--gray); font-size: 1.5rem;">
                         <i class="fab fa-cc-visa"></i>
                         <i class="fab fa-cc-mastercard"></i>
                         <i class="fab fa-cc-paypal"></i>
@@ -124,5 +79,7 @@
     <footer style="margin-top: 4rem;">
         <p>&copy; 2026 NexShop. Secure Checkout.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
+
 </html>
